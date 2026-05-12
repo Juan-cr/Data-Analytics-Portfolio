@@ -32,6 +32,7 @@ I am a native Spanish speaker and fluent English speaker passionate about data, 
 ### Programming
 - Python (Currently Learning)
 - C#
+- Visual Basic
 
 ---
 
